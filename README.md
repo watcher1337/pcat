@@ -1,6 +1,6 @@
 # pcat (PHP port)
 
-Pure PHP port of the Rust [`pcat`](https://github.com/xct/rcat) reverse/bind shell CLI. It keeps the original command surface and stream behavior as closely as PHP allows.
+Pure PHP port of the Rust [`rcat`](https://github.com/xct/rcat) reverse/bind shell CLI. It keeps the original command surface and stream behavior as closely as PHP allows.
 
 ## Requirements
 
