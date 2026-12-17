@@ -16,14 +16,14 @@ final class CliCommand
 
 final class Cli
 {
-    private const NAME = 'rcat';
+    private const NAME = 'pcat';
     private const VERSION = '0.1';
-    private const TOP_HELP = "rcat 0.1\n"
+    private const TOP_HELP = "pcat 0.1\n"
         . "xct (@xct_de)\n"
         . "simple nc clone\n"
         . "\n"
         . "USAGE:\n"
-        . "    rcat [SUBCOMMAND]\n"
+        . "    pcat [SUBCOMMAND]\n"
         . "\n"
         . "OPTIONS:\n"
         . "    -h, --help       Print help information\n"
@@ -34,10 +34,10 @@ final class Cli
         . "    help       Print this message or the help of the given subcommand(s)\n"
         . "    listen     \n";
 
-    private const CONNECT_HELP = "rcat-connect 0.1\n"
+    private const CONNECT_HELP = "pcat-connect 0.1\n"
         . "\n"
         . "USAGE:\n"
-        . "    rcat connect <ip> <port>\n"
+        . "    pcat connect <ip> <port>\n"
         . "\n"
         . "ARGS:\n"
         . "    <ip>    \n"
@@ -47,10 +47,10 @@ final class Cli
         . "    -h, --help       Print help information\n"
         . "    -V, --version    Print version information\n";
 
-    private const LISTEN_HELP = "rcat-listen 0.1\n"
+    private const LISTEN_HELP = "pcat-listen 0.1\n"
         . "\n"
         . "USAGE:\n"
-        . "    rcat listen <ip> <port>\n"
+        . "    pcat listen <ip> <port>\n"
         . "\n"
         . "ARGS:\n"
         . "    <ip>    \n"
@@ -159,7 +159,7 @@ final class Cli
         if ($suggestion !== null) {
             self::usageError(
                 "The subcommand '{$first}' wasn't recognized\n\n\tDid you mean {$suggestion}?\n\n"
-                . "If you believe you received this message in error, try re-running with 'rcat -- {$first}'"
+                . "If you believe you received this message in error, try re-running with 'pcat -- {$first}'"
             );
         }
         self::usageError(self::unexpectedArgument($first));
@@ -181,7 +181,7 @@ final class Cli
 
     private static function subcommandUsage(string $name): string
     {
-        return 'rcat ' . $name . ' <ip> <port>';
+        return 'pcat ' . $name . ' <ip> <port>';
     }
 
     private static function suggestSubcommand(string $input): ?string
@@ -198,7 +198,7 @@ final class Cli
         return $distance <= 2 ? $best : null;
     }
 
-    private static function usageError(string $message, string $usage = 'rcat [SUBCOMMAND]'): never
+    private static function usageError(string $message, string $usage = 'pcat [SUBCOMMAND]'): never
     {
         self::writeStderr(
             "error: {$message}\n\nUSAGE:\n    {$usage}\n\nFor more information try --help\n"

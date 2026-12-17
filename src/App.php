@@ -25,11 +25,11 @@ final class App
                 return 0;
             }
 
-            Cli::printTopHelp();
+        Cli::printTopHelp();
             return 0;
         }
 
-        $script = $argv[0] ?? 'rcat';
+        $script = $argv[0] ?? 'pcat';
         $name = basename($script);
         if (str_ends_with($name, '.php')) {
             $name = substr($name, 0, -4);

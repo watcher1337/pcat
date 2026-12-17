@@ -161,9 +161,9 @@ final class Common
 
     public static function fail(string $message, int $code = 101): never
     {
-        fwrite(STDERR, "rcat: {$message}\n");
+        fwrite(STDERR, "pcat: {$message}\n");
         if (defined('HTTP_VERSION') && PHP_SAPI === 'cli') {
-            fwrite(STDERR, "rcat: Error\n");
+            fwrite(STDERR, "pcat: Error\n");
         }
         exit($code);
     }

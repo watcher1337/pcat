@@ -1,7 +1,9 @@
 /target
 xs*
+.pcat.cache
 .php-cs-fixer.cache
 .phpunit.result.cache
 .phpunit.cache/
 *.log
 vendor/
+*.php.swp
