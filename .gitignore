@@ -1,0 +1,7 @@
+/target
+xs*
+.php-cs-fixer.cache
+.phpunit.result.cache
+.phpunit.cache/
+*.log
+vendor/
